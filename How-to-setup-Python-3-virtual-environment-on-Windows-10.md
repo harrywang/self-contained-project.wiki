@@ -24,7 +24,7 @@ After installation, type `python` or `python3` will enter the Python 3 shell, us
 
 ## 3. Create Virtual Environment
 
-**NOTE**: you have to run `Set-ExecutionPolicy Unrestricted -Force` in PowerShell to make the following work: https://stackoverflow.com/questions/18713086/virtualenv-wont-activate-on-windows:
+**NOTE**: you have to run `Set-ExecutionPolicy Unrestricted -Force` in PowerShell to make this step work (https://stackoverflow.com/questions/18713086/virtualenv-wont-activate-on-windows):
 
 I switched to my user home directory and created a folder named "python-project" and use the following commands to create, activate, deactivate the virtual environment:
 
