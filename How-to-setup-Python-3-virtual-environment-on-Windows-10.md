@@ -1,11 +1,13 @@
-1. Run PowerShell as Administrator: https://www.top-password.com/blog/5-ways-to-run-powershell-as-administrator-in-windows-10/
+## 1. Run PowerShell as Administrator:
+
+See: https://www.top-password.com/blog/5-ways-to-run-powershell-as-administrator-in-windows-10/
 <img width="426" alt="Screen Shot 2020-02-15 at 3 44 33 PM" src="https://user-images.githubusercontent.com/595772/74595088-8980bf80-500b-11ea-9464-51e540561589.png">
 
 Choose Yes:
 
 <img width="230" alt="Screen Shot 2020-02-15 at 3 47 13 PM" src="https://user-images.githubusercontent.com/595772/74595094-99000880-500b-11ea-8f57-7418f3abffdc.png">
 
-2. Install Python 3
+## 2. Install Python 3
 
 Type `python` will open windows store - click to install Python 3 (Python 3.7 shown in the screenshot)
 
@@ -19,7 +21,7 @@ After installation, type `python` or `python3` will enter the Python 3 shell, us
 
 <img width="429" alt="Screen Shot 2020-02-15 at 3 34 57 PM" src="https://user-images.githubusercontent.com/595772/74595133-03b14400-500c-11ea-8ea6-c3912ecc4ced.png">
 
-3. Create Virtual Environment
+## 3. Create Virtual Environment
 
 **NOTE**: you have to run `Set-ExecutionPolicy Unrestricted -Force` in PowerShell to make the following work: https://stackoverflow.com/questions/18713086/virtualenv-wont-activate-on-windows:
 
