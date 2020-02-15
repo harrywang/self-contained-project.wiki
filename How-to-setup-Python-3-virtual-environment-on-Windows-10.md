@@ -1,6 +1,7 @@
 ## 1. Run PowerShell as Administrator:
 
 See: https://www.top-password.com/blog/5-ways-to-run-powershell-as-administrator-in-windows-10/
+
 <img width="426" alt="Screen Shot 2020-02-15 at 3 44 33 PM" src="https://user-images.githubusercontent.com/595772/74595088-8980bf80-500b-11ea-9464-51e540561589.png">
 
 Choose Yes:
