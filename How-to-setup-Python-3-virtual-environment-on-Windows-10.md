@@ -15,3 +15,22 @@ Click to install:
 
 <img width="511" alt="Screen Shot 2020-02-15 at 3 32 11 PM" src="https://user-images.githubusercontent.com/595772/74595121-dd8ba400-500b-11ea-95eb-e4fdd5de4e25.png">
 
+After installation, type `python` or `python3` will enter the Python 3 shell, use `exit()` to quit the shell:
+
+<img width="429" alt="Screen Shot 2020-02-15 at 3 34 57 PM" src="https://user-images.githubusercontent.com/595772/74595133-03b14400-500c-11ea-8ea6-c3912ecc4ced.png">
+
+3. Create Virtual Environment
+
+**NOTE**: you have to run `Set-ExecutionPolicy Unrestricted -Force` in PowerShell to make the following work: https://stackoverflow.com/questions/18713086/virtualenv-wont-activate-on-windows:
+
+I switched to my user home directory and created a folder named "python-project" and use the following commands to create, activate, deactivate the virtual environment:
+
+```
+python3 -m venv venv
+ .\venv\Scripts\Activate.ps1
+deactivate
+```
+
+<img width="436" alt="Screen Shot 2020-02-15 at 3 52 52 PM" src="https://user-images.githubusercontent.com/595772/74595221-d5803400-500c-11ea-97a6-5b1b35a4af97.png">
+
+Done!
